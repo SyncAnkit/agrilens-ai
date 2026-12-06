@@ -9,6 +9,7 @@
 
 **Live Demo:** https://agrilens-ai.vercel.app  
 **API Docs:** https://agrilens-ai-x9sl.onrender.com
+
 **API Health Check:** https://agrilens-ai-x9sl.onrender.com/health
 
 **AgriLens AI** is a full-stack, explainable computer vision and generative AI platform that diagnoses 38 plant diseases from leaf photographs, highlights affected regions with visual saliency heatmaps, fuses real-time local weather (temperature, rainfall, and humidity) with verified agricultural RAG guidelines, and streams bilingual (**English / Hindi**) treatment plans with voice playback.
