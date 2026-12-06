@@ -1,0 +1,72 @@
+{
+  "early blight": {
+    "source": "ICAR Integrated Disease Management Guide",
+    "pathogen": "Alternaria solani (Fungal)",
+    "organic_steps": [
+      "Prune and destroy lower infected leaves showing dark concentric rings; never compost them.",
+      "Mulch around the plant base and water only at soil level in the morning to keep foliage dry.",
+      "Spray neem oil (3 ml/L) or copper-based organic fungicide every 7-10 days during dry weather."
+    ],
+    "weather_note": "Avoid spraying if rain is expected within 6 hours; high humidity accelerates spore spread."
+  },
+  "late blight": {
+    "source": "PlantVillage & FAO Potato/Tomato Blight Protocol",
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "organic_steps": [
+      "Immediately remove and bag severely blighted plants to prevent rapid wind-borne spread.",
+      "Increase spacing and airflow; stop overhead irrigation immediately.",
+      "Apply preventive copper oxychloride or Bacillus subtilis bio-fungicide before cool, wet spells."
+    ],
+    "weather_note": "Cool, humid, and rainy conditions create extreme outbreak risk; inspect fields daily."
+  },
+  "powdery mildew": {
+    "source": "ICAR Horticultural Crop Protection Manual",
+    "pathogen": "Podosphaera / Erysiphe spp. (Fungal)",
+    "organic_steps": [
+      "Remove heavily dusted white shoots and improve canopy sunlight penetration.",
+      "Apply a morning spray of potassium bicarbonate or diluted neem oil (3-5 ml/L) with a mild soap sticker.",
+      "Avoid excess nitrogen fertilizer, which produces tender mildew-prone growth."
+    ],
+    "weather_note": "Thrives in warm days and humid nights; spray early morning before direct afternoon heat."
+  },
+  "bacterial spot": {
+    "source": "Extension Plant Pathology Advisory",
+    "pathogen": "Xanthomonas spp. (Bacterial)",
+    "organic_steps": [
+      "Avoid working in the field when foliage is wet to stop mechanical spread between plants.",
+      "Remove infected debris and rotate away from solanaceous crops for at least 2 seasons.",
+      "Apply fixed copper bio-bactericide early in the morning when dry weather is forecast."
+    ],
+    "weather_note": "Rain splash rapidly spreads bacteria; prioritize drainage and dry-window spraying."
+  },
+  "rust": {
+    "source": "ICAR Cereal & Orchard Rust Advisory",
+    "pathogen": "Puccinia / Gymnosporangium spp. (Fungal)",
+    "organic_steps": [
+      "Remove heavily pustuled leaves early and clear nearby alternate host weeds.",
+      "Ensure balanced potassium nutrition to strengthen leaf tissue.",
+      "Spray wettable sulfur or neem-based bio-fungicide during calm, dry mornings."
+    ],
+    "weather_note": "Dew and high humidity trigger rust spore germination; avoid evening watering."
+  },
+  "healthy": {
+    "source": "AgriLens Preventive Crop Care Standard",
+    "pathogen": "None detected",
+    "organic_steps": [
+      "Maintain consistent morning root-zone irrigation and inspect leaf undersides weekly.",
+      "Apply compost or vermicompost to sustain soil microbiome and plant immunity.",
+      "Keep field borders weed-free to reduce insect vectors and fungal reservoirs."
+    ],
+    "weather_note": "Monitor local humidity spikes to apply preventive bio-sprays only if needed."
+  },
+  "default": {
+    "source": "ICAR General Integrated Pest Management (IPM)",
+    "pathogen": "Fungal / Bacterial / Viral Stress",
+    "organic_steps": [
+      "Isolate and prune visibly spotted or wilting leaves and dispose of them away from the field.",
+      "Improve airflow between rows and avoid overhead watering late in the day.",
+      "Apply a broad-spectrum organic neem oil (3 ml/L) or Trichoderma bio-agent during a dry window."
+    ],
+    "weather_note": "Always time sprays for dry, low-wind mornings so treatments adhere effectively."
+  }
+}
