@@ -1,4 +1,12 @@
 # AgriLens AI — Explainable Plant Disease Diagnostics & Advisory Platform
+
+![CI](https://github.com/BaseAnkit/agrilens-ai/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 **Live Demo:** https://agrilens-ai.vercel.app  
 **API Docs:** https://agrilens-ai-x9sl.onrender.com
 
